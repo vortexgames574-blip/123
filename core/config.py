@@ -1,0 +1,8 @@
+APP_NAME = "Content Manager Pro"
+
+APP_VERSION = "1.0.0"
+
+WINDOW_WIDTH = 1440
+WINDOW_HEIGHT = 900
+
+DEFAULT_THEME = "dark"
